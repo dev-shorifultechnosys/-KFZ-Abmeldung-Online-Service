@@ -1,0 +1,16 @@
+<svg width="760" height="420" viewBox="0 0 760 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="760" height="420" rx="28" fill="#F7F9FB"/>
+<rect x="121" y="86" width="212" height="238" rx="24" fill="white" stroke="#16353D" stroke-width="5"/>
+<text x="169" y="143" font-family="Arial" font-size="24" font-weight="700" fill="#16353D">Service Price</text>
+<text x="151" y="206" font-family="Arial" font-size="58" font-weight="700" fill="#B51E23">€29.95</text>
+<path d="M159 241H292" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+<path d="M159 268H280" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+<rect x="159" y="289" width="132" height="24" rx="12" fill="#B51E23"/>
+<circle cx="540" cy="182" r="90" fill="white" stroke="#16353D" stroke-width="5"/>
+<path d="M540 126V182L580 206" stroke="#B51E23" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="540" cy="182" r="12" fill="#16353D"/>
+<path d="M446 182H486" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+<path d="M594 182H634" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+<path d="M540 88V128" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+<path d="M540 236V276" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+</svg>

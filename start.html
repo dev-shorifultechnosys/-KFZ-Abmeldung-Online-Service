@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start Vehicle Deregistration Request</title>
+  <meta name="description" content="Start the online vehicle deregistration request in Germany.">
+  <meta name="keywords" content="vehicle deregistration Germany, deregister car online, online car deregistration, German vehicle deregistration service">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="start">
+
+    <header>
+      <div class="top-alert">
+        <div class="container d-flex flex-wrap justify-content-between gap-2 align-items-center">
+          <div><strong>Online Vehicle Deregistration Service</strong> | Fast, simple, secure.</div>
+          <div class="d-flex align-items-center gap-3"><span><i class="bi bi-shield-lock me-1"></i>SSL Secured</span><span><i class="bi bi-check2-circle me-1"></i>GDPR Ready</span></div>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <div class="brand-wrap">
+              <div class="brand-badge"><i class="bi bi-car-front-fill"></i></div>
+              <div>
+                <div style="font-size:1.1rem;line-height:1;font-weight:800">KFZ-Abmeldung</div>
+                <div style="font-size:.88rem;color:var(--muted);font-weight:700">Online Service Germany</div>
+              </div>
+            </div>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto me-lg-3">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="benefits.html">Benefits</a></li>
+              <li class="nav-item"><a class="nav-link" href="process.html">Process</a></li>
+              <li class="nav-item"><a class="nav-link" href="price.html">Price</a></li>
+              <li class="nav-item"><a class="nav-link active" href="start.html">Start</a></li>
+              <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <a href="start.html" class="btn btn-primary">Start Vehicle Deregistration</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="mini-hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="small-label"><i class="bi bi-building-check"></i> Official portal style design</span>
+            <h1 class="hero-title mt-3">Start the Vehicle Deregistration Request</h1>
+            <p class="mt-3 mb-0">This page includes the full seven-step start flow with structured input fields and a final summary before submission.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4"><a href="process.html" class="btn btn-outline-primary">View Process</a></div>
+          </div>
+          <div class="col-lg-5">
+            <div class="page-header-card">
+              <img src="assets/img/hero-portal.svg" alt="Vehicle deregistration portal illustration" class="img-fluid">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="section-padding pt-3">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-5">
+        <div class="info-card h-100">
+          <h5>Start your request</h5>
+          <p>The form below follows the project description exactly. Users enter all required information directly into the website in seven clear steps.</p>
+          <ul class="check-list mt-3">
+            <li>No document upload is required</li>
+            <li>All vehicle and security details are entered directly</li>
+            <li>Users can review everything before final submission</li>
+          </ul>
+          <div class="price-banner mt-4">
+            <div>
+              <div class="fw-bold">Service price</div>
+              <div class="text-danger fs-3 fw-bold">€29.95</div>
+            </div>
+            <span class="badge-soft">Secure online process</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div id="deregWizard" class="wizard-wrap">
+          <div class="wizard-top">
+            <div class="progress-steps">
+              <div class="progress-step">1. Plate</div>
+              <div class="progress-step">2. VIN</div>
+              <div class="progress-step">3. Reg Code</div>
+              <div class="progress-step">4. Plate Code 1</div>
+              <div class="progress-step">5. Plate Code 2</div>
+              <div class="progress-step">6. Contact</div>
+              <div class="progress-step">7. Review</div>
+            </div>
+          </div>
+          <div class="wizard-body">
+            <div class="wizard-pane active">
+              <h4 class="fw-bold mb-3">Step 1: Enter vehicle license plate number</h4>
+              <label class="form-label" for="plateNumber">License plate number</label>
+              <input type="text" id="plateNumber" class="form-control" required placeholder="e.g. B-AB 1234">
+              <div class="form-help mt-2">Enter the registration plate exactly as shown on the vehicle.</div>
+            </div>
+            <div class="wizard-pane">
+              <h4 class="fw-bold mb-3">Step 2: Enter VIN / chassis number</h4>
+              <label class="form-label" for="vinNumber">VIN / Chassis number</label>
+              <input type="text" id="vinNumber" class="form-control" required placeholder="Enter VIN / FIN number">
+            </div>
+            <div class="wizard-pane">
+              <h4 class="fw-bold mb-3">Step 3: Registration certificate security code</h4>
+              <label class="form-label" for="registrationCode">Registration certificate security code</label>
+              <input type="text" id="registrationCode" class="form-control" required placeholder="Enter security code">
+            </div>
+            <div class="wizard-pane">
+              <h4 class="fw-bold mb-3">Step 4: First license plate security code</h4>
+              <label class="form-label" for="plateCode1">License plate security code 1</label>
+              <input type="text" id="plateCode1" class="form-control" required placeholder="Enter first plate code">
+            </div>
+            <div class="wizard-pane">
+              <h4 class="fw-bold mb-3">Step 5: Second license plate security code</h4>
+              <label class="form-label" for="plateCode2">License plate security code 2</label>
+              <input type="text" id="plateCode2" class="form-control" required placeholder="Enter second plate code">
+            </div>
+            <div class="wizard-pane">
+              <h4 class="fw-bold mb-3">Step 6: Enter contact details</h4>
+              <div class="row g-3">
+                <div class="col-md-6"><label class="form-label" for="firstName">First name</label><input type="text" id="firstName" class="form-control" required></div>
+                <div class="col-md-6"><label class="form-label" for="lastName">Last name</label><input type="text" id="lastName" class="form-control" required></div>
+                <div class="col-md-6"><label class="form-label" for="emailAddress">Email address</label><input type="email" id="emailAddress" class="form-control" required></div>
+                <div class="col-md-6"><label class="form-label" for="phoneNumber">Phone number</label><input type="text" id="phoneNumber" class="form-control" required></div>
+                <div class="col-12"><label class="form-label" for="addressOptional">Address (optional)</label><textarea id="addressOptional" class="form-control" rows="3" placeholder="Street, postal code, city"></textarea></div>
+              </div>
+            </div>
+            <div class="wizard-pane">
+              <h4 class="fw-bold mb-3">Step 7: Summary & final submission</h4>
+              <div class="review-row"><strong>License plate:</strong> <span id="reviewPlate"></span></div>
+              <div class="review-row"><strong>VIN / Chassis number:</strong> <span id="reviewVin"></span></div>
+              <div class="review-row"><strong>Registration certificate security code:</strong> <span id="reviewRegCode"></span></div>
+              <div class="review-row"><strong>License plate security code 1:</strong> <span id="reviewPlateCode1"></span></div>
+              <div class="review-row"><strong>License plate security code 2:</strong> <span id="reviewPlateCode2"></span></div>
+              <div class="review-row"><strong>First name:</strong> <span id="reviewFirst"></span></div>
+              <div class="review-row"><strong>Last name:</strong> <span id="reviewLast"></span></div>
+              <div class="review-row"><strong>Email address:</strong> <span id="reviewEmail"></span></div>
+              <div class="review-row"><strong>Phone number:</strong> <span id="reviewPhone"></span></div>
+              <div class="review-row"><strong>Address:</strong> <span id="reviewAddress"></span></div>
+              <div class="form-check mt-3">
+                <input class="form-check-input" type="checkbox" id="privacyConsent" required>
+                <label class="form-check-label" for="privacyConsent">I confirm that the information entered is correct and I agree to the <a href="privacy-policy.html" target="_blank">Privacy Policy</a> and <a href="terms.html" target="_blank">Terms</a>.</label>
+                <div class="invalid-feedback">Please confirm the privacy and terms consent before submitting.</div>
+              </div>
+            </div>
+            <div class="d-flex justify-content-between gap-3 mt-4">
+              <button id="wizardBack" class="btn btn-outline-primary" type="button">Back</button>
+              <div class="ms-auto d-flex gap-3">
+                <button id="wizardNext" class="btn btn-primary" type="button">Next Step</button>
+                <button id="wizardSubmit" class="btn btn-primary" type="button" style="display:none">Submit Vehicle Deregistration Request</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <footer class="footer mt-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="footer-title">KFZ-Abmeldung Online Service</div>
+            <p class="mb-3">Modern, trustworthy, and easy-to-use online portal for vehicle deregistration requests across Germany.</p>
+          </div>
+          <div class="col-sm-6 col-lg-2">
+            <div class="footer-title">Pages</div>
+            <div class="d-flex flex-column gap-2">
+              <a href="index.html">Home</a>
+              <a href="benefits.html">Benefits</a>
+              <a href="process.html">Process</a>
+              <a href="price.html">Price</a>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-2">
+            <div class="footer-title">Support</div>
+            <div class="d-flex flex-column gap-2">
+              <a href="start.html">Start Request</a>
+              <a href="faq.html">FAQ</a>
+              <a href="contact.html">Contact</a>
+              <a href="privacy-policy.html">Privacy Policy</a>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="footer-title">Contact</div>
+            <p class="mb-1"><i class="bi bi-telephone me-2"></i>+49 30 0000 0000</p>
+            <p class="mb-1"><i class="bi bi-envelope me-2"></i>info@kfz-online-service.de</p>
+            <p class="mb-0"><i class="bi bi-clock me-2"></i>Support: Mon-Sun, 08:00 - 20:00</p>
+            <div class="legal-links mt-3">
+              <a href="imprint.html">Imprint</a>
+              <a href="privacy-policy.html">Privacy Policy</a>
+              <a href="terms.html">Terms</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+          <div>© 2026 KFZ-Abmeldung Online Service. All rights reserved.</div>
+          <div>SEO keywords: vehicle deregistration Germany, deregister car online, online car deregistration</div>
+        </div>
+      </div>
+    </footer>
+    <a href="https://wa.me/491234567890" class="floating-whatsapp" aria-label="WhatsApp contact"><i class="bi bi-whatsapp"></i></a>
+    
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

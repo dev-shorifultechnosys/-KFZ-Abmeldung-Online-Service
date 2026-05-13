@@ -1,0 +1,32 @@
+<svg width="800" height="560" viewBox="0 0 800 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="560" rx="28" fill="#F7F9FB"/>
+<path d="M77 409C160 333 223 290 314 270C404 250 489 263 585 337" stroke="#DCE3EA" stroke-width="6" stroke-linecap="round"/>
+<path d="M487 160C533 133 585 118 647 118" stroke="#DCE3EA" stroke-width="6" stroke-linecap="round"/>
+<path d="M86 160H232" stroke="#DCE3EA" stroke-width="6" stroke-linecap="round"/>
+<circle cx="672" cy="108" r="18" fill="#F1F4F7" stroke="#95A3B3" stroke-width="3"/>
+<path d="M672 102V116M665 109H679" stroke="#95A3B3" stroke-width="3" stroke-linecap="round"/>
+<rect x="364" y="80" width="200" height="390" rx="36" fill="white" stroke="#16353D" stroke-width="8"/>
+<rect x="423" y="96" width="82" height="16" rx="8" fill="#16353D"/>
+<rect x="390" y="136" width="148" height="88" rx="16" fill="#E8EFF4"/>
+<path d="M430 214C435 189 457 172 484 172C512 172 534 189 539 214" stroke="#8DA0AE" stroke-width="6" stroke-linecap="round"/>
+<path d="M444 215V201C444 178 462 160 484 160C506 160 524 178 524 201V215" stroke="#8DA0AE" stroke-width="6" stroke-linecap="round"/>
+<rect x="401" y="255" width="126" height="18" rx="9" fill="#DCE3EA"/>
+<rect x="401" y="286" width="92" height="16" rx="8" fill="#DCE3EA"/>
+<rect x="401" y="330" width="126" height="24" rx="12" fill="#B51E23"/>
+<circle cx="166" cy="232" r="66" fill="white" stroke="#16353D" stroke-width="5"/>
+<rect x="117" y="217" width="98" height="31" rx="7" fill="#D6EEF0" stroke="#16353D" stroke-width="4"/>
+<text x="130" y="239" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#16353D">B - AB 1234</text>
+<rect x="132" y="254" width="68" height="23" rx="5" fill="white" stroke="#16353D" stroke-width="3"/>
+<text x="145" y="271" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#16353D">VIN / FIN</text>
+<path d="M264 162H338C349 162 358 171 358 182V241C358 252 349 261 338 261H264C253 261 244 252 244 241V182C244 171 253 162 264 162Z" fill="white" stroke="#16353D" stroke-width="4"/>
+<path d="M267 196H332" stroke="#95A3B3" stroke-width="4" stroke-linecap="round"/>
+<path d="M267 219H319" stroke="#95A3B3" stroke-width="4" stroke-linecap="round"/>
+<path d="M280 178L293 190L319 167" stroke="#B51E23" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220 430C237 453 264 470 295 470H330C377 470 415 432 415 385V366" stroke="#16353D" stroke-width="8" stroke-linecap="round"/>
+<path d="M207 408L221 430L246 420" stroke="#16353D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M304 386C327 407 353 429 372 453" stroke="#F0C4A8" stroke-width="26" stroke-linecap="round"/>
+<path d="M335 420C366 446 400 477 430 513" stroke="#F0C4A8" stroke-width="24" stroke-linecap="round"/>
+<path d="M457 470H615" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+<path d="M453 428H633" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+<path d="M108 463H206" stroke="#DCE3EA" stroke-width="8" stroke-linecap="round"/>
+</svg>

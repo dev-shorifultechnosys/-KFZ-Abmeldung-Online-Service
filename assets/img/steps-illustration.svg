@@ -1,0 +1,23 @@
+<svg width="780" height="260" viewBox="0 0 780 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="780" height="260" rx="24" fill="#F7F9FB"/>
+<circle cx="110" cy="126" r="54" fill="white" stroke="#16353D" stroke-width="4"/>
+<circle cx="390" cy="126" r="54" fill="white" stroke="#16353D" stroke-width="4"/>
+<circle cx="670" cy="126" r="54" fill="white" stroke="#16353D" stroke-width="4"/>
+<path d="M164 126H336" stroke="#95A3B3" stroke-width="4" stroke-dasharray="10 10"/>
+<path d="M444 126H616" stroke="#95A3B3" stroke-width="4" stroke-dasharray="10 10"/>
+<rect x="73" y="110" width="74" height="22" rx="6" fill="#D6EEF0" stroke="#16353D" stroke-width="3"/>
+<text x="86" y="126" font-family="Arial" font-size="14" font-weight="700" fill="#16353D">B - AB 1234</text>
+<rect x="83" y="136" width="54" height="18" rx="4" fill="white" stroke="#16353D" stroke-width="2"/>
+<text x="96" y="149" font-family="Arial" font-size="11" font-weight="700" fill="#16353D">VIN</text>
+<rect x="359" y="97" width="62" height="74" rx="8" fill="white" stroke="#16353D" stroke-width="3"/>
+<path d="M371 118H409" stroke="#95A3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M371 133H401" stroke="#95A3B3" stroke-width="3" stroke-linecap="round"/>
+<path d="M372 100L388 114H419" stroke="#16353D" stroke-width="3"/>
+<path d="M374 150L385 161L408 138" stroke="#B51E23" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="631" y="103" width="78" height="48" rx="9" fill="white" stroke="#16353D" stroke-width="3"/>
+<text x="647" y="132" font-family="cursive" font-size="25" fill="#16353D">Sign</text>
+<circle cx="682" cy="161" r="15" fill="#B51E23" opacity="0.85"/>
+<text x="94" y="207" font-family="Arial" font-size="16" font-weight="700" fill="#16353D">1. Enter vehicle data</text>
+<text x="343" y="207" font-family="Arial" font-size="16" font-weight="700" fill="#16353D">2. Check security codes</text>
+<text x="621" y="207" font-family="Arial" font-size="16" font-weight="700" fill="#16353D">3. Confirm request</text>
+</svg>
